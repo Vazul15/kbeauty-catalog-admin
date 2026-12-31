@@ -2,6 +2,8 @@
 
 I built MyKBeauty, a catalog and inventory admin tool for a Korean skincare shop. Staff can edit a product, set a price for each pack size, and record incoming stock by lot and expiry date.
 
+**Source code:** [Products API (Go)](https://github.com/Vazul15/go-be-products) · [Inventory API (Go)](https://github.com/Vazul15/go-be-inventory) · [BFF (Go)](https://github.com/Vazul15/go-BFF) · [Admin UI (Next.js)](https://github.com/Vazul15/beauty-admin-UI) · [Shared Go libraries](#go-libraries-i-built)
+
 I split the Go backend into separate services for catalog and stock: Products owns descriptions and prices, while Inventory tracks how many units of each pack are available to sell. A third Go service combines their data for the Next.js dashboard, so staff can see prices and availability together without keeping a second stock count.
 
 **Containers, build & observability**
@@ -30,7 +32,7 @@ Products and Inventory use [Goose](https://github.com/pressly/goose) for schema 
 
 <a href="./pics/catalog.png"><img src="./pics/catalog.png" width="600" alt="MyKBeauty overview: three products, 24 available units, and one out-of-stock sunscreen"></a>
 
-*The Beauty of Joseon sunscreen is still listed in the catalog even though its available stock is zero.*
+_The Beauty of Joseon sunscreen is still listed in the catalog even though its available stock is zero._
 
 **Scope:** Working admin prototype. Checkout and payments are outside this project. [Source repositories](#how-the-pieces-fit-together) · [Go architecture](#go-backend-architecture) · [Tests and recovery](#what-i-tested)
 
